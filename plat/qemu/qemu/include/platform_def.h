@@ -86,15 +86,15 @@
 #define SEC_SRAM_SIZE			0x00100000
 
 #define SEC_DRAM_BASE			0x0e100000
-#define SEC_DRAM_SIZE			0x00f00000
+#define SEC_DRAM_SIZE			0x0df00000
 
 #define SECURE_GPIO_BASE		0x090b0000
 #define SECURE_GPIO_SIZE		0x00001000
 #define SECURE_GPIO_POWEROFF		0
 #define SECURE_GPIO_RESET		1
 
-/* Load pageable part of OP-TEE 2MB above secure DRAM base */
-#define QEMU_OPTEE_PAGEABLE_LOAD_BASE	(SEC_DRAM_BASE + 0x00200000)
+/* Load pageable part of OP-TEE 4MB above secure DRAM base for pager */
+#define QEMU_OPTEE_PAGEABLE_LOAD_BASE	(SEC_DRAM_BASE + 0x00400000)
 #define QEMU_OPTEE_PAGEABLE_LOAD_SIZE	0x00400000
 
 /*
